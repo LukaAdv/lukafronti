@@ -1,0 +1,68 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Khinkali",
+      "restaurant": "Khinkali House",
+      "price": "GEL 21",
+      "image": "Images/Khinkali.png",
+      "alt": "Khinkali"
+    },
+    {
+      "id": 2,
+      "name": "Khachapuri",
+      "restaurant": "Khachapuri House",
+      "price": "GEL 20",
+      "image": "Images/Khacapuri.png",
+      "alt": "Khachapuri"
+    },
+    {
+      "id": 3,
+      "name": "Mwvali",
+      "restaurant": "Mwvali House",
+      "price": "GEL 19",
+      "image": "Images/Mwvadi.png",
+      "alt": "Mwvali"
+    },
+    {
+      "id": 4,
+      "name": "Pkhali",
+      "restaurant": "Georgian Kitchen",
+      "price": "GEL 15",
+      "image": "Images/Phkali.jpg",
+      "alt": "Pkhali"
+    },
+    {
+      "id": 5,
+      "name": "Lobio",
+      "restaurant": "Traditional Georgian",
+      "price": "GEL 12",
+      "image": "Images/Lobio.jpg",
+      "alt": "Lobio"
+    },
+    {
+      "id": 6,
+      "name": "Shkmeruli",
+      "restaurant": "Chicken Delights",
+      "price": "GEL 18",
+      "image": "Images/Shkmeruli.jpg",
+      "alt": "Shkmeruli"
+    },
+    {
+      "id": 7,
+      "name": "Badrijani Nigvzit",
+      "restaurant": "Vegetarian House",
+      "price": "GEL 14",
+      "image": "Images/Badrijani Nigvzit.jpg",
+      "alt": "Badrijani Nigvzit"
+    },
+    {
+      "id": 8,
+      "name": "Chakapuli",
+      "restaurant": "Lamb Specialty",
+      "price": "GEL 22",
+      "image": "Images/Chakapuli.jpg",
+      "alt": "Chakapuli"
+    }
+  ]
+}
