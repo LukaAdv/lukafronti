@@ -365,7 +365,7 @@ body {
     transition: transform 0.3s ease;
     min-width: max-content;
 }
-}
+
 
 .item-card {
     flex: 0 0 360px;
@@ -1216,7 +1216,7 @@ body {
         padding-top: 15px;
         font-size: 10px;
     }
-}
+
 
 @media (min-width: 769px) {
     .footer-main {
